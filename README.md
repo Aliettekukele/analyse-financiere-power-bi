@@ -47,6 +47,10 @@ L'objectif est de suivre les revenus, les dépenses et le résultat financier af
 - Comparaison mensuelle des revenus et des dépenses.
 - Évolution mensuelle du résultat financier.
 
+## Aperçu du tableau de bord
+
+![Tableau de bord financier Power BI](dashboard-analyse-financiere.PNG)
+
 ## Fichiers du projet
 
 - `Projet_4_Analyse_Financiere.xlsx` : fichier source et analyses réalisées avec Excel.
